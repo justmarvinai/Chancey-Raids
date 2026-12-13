@@ -1,0 +1,10 @@
+# Agent instructions — Chancey Raids
+
+- Deliver working code, not just plans or UI prototypes. Read `02_GAME_DESIGN.md` through `05_TECH_QA.md` before editing. Treat `01_SLOTBOUND_RESEARCH.md` as non-normative.
+- Preserve existing files and user changes; inspect the repo first. Use a single static Vite application. No server/API routes, database, authentication, paid or remote runtime services, external asset URLs, Next.js, Electron dependencies in the browser bundle, or real-money wagering.
+- Strict TypeScript; deterministic pure simulation separate from React and PixiJS. No gameplay `Math.random()`, wall-clock-dependent outcome, render-driven combat or duplicate state authority. Data-driven stable IDs; validate content and saves. No `any` unless narrowly justified.
+- Keep all assets original or appropriately licensed with provenance; no reference game assets, copied layouts, text or extracted data. Bundle fonts/audio/images locally. Never introduce a paid random reward system.
+- Work in runnable vertical slices, then expand. Test invariants and edge cases, run production build, smoke-test browser UI and inspect screenshots. Do not fake test results or claim deployment/Steam certification without verification. Fix root causes rather than disabling tests.
+- Maintain `README.md`, `IMPLEMENTATION_STATUS.md` and `ASSET_CREDITS.md` in the implementation repo. Include exact run/test/build commands, assumptions, balance changes, gaps, and actual test outputs. Keep the lockfile committed; use compatible stable package versions and an active Node LTS supported by Vercel. No speculative dependency upgrades.
+- Keep code modular and understandable. Avoid premature ECS, microservices, global event buses, dependency injection frameworks or excessive libraries. Use original cohesive game presentation, not a SaaS dashboard.
+- Browser v1 must be playable from start to win/loss, save/resume, unlock progression, and repeat without dev tools. If constrained, finish the current playable slice, report unmet acceptance gates explicitly, and leave the repo runnable.
